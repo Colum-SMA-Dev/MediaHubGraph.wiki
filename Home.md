@@ -22,6 +22,6 @@ Concept Graph : maps relationships between Themes and Scenes
 	Theme : named groups of tags in a scene
 	Tags : word relations mapped to media
 
-![](https://drive.google.com/cc23f8fc-4a7c-4ab4-80df-ed1201fbd216)
+![](https://raw.githubusercontent.com/Colum-SMA-Dev/MediaHubGraph/master/GraphUI2.png)
 
 ![](https://raw.githubusercontent.com/Colum-SMA-Dev/MediaHubGraph/master/GraphUI1.png)
