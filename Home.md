@@ -24,4 +24,4 @@ Concept Graph : maps relationships between Themes and Scenes
 
 ![](https://drive.google.com/cc23f8fc-4a7c-4ab4-80df-ed1201fbd216)
 
-![](https://drive.google.com/219bff03-178b-470a-968b-39192a5ed643)
+![](https://raw.githubusercontent.com/Colum-SMA-Dev/MediaHubGraph/master/GraphUI1.png)
